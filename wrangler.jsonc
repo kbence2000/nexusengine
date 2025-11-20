@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-10-08",
+  "main": "src/index.ts",
+  "name": "nexusengine",
+  "upload_source_maps": true,
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "tacnexusengine",
+      "database_id": "ed1921e2-06dc-4fc3-982f-34d1f2bfd96d"
+    }
+  ]
+}
